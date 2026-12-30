@@ -1,6 +1,6 @@
 # Emidio Trancoso
 
-**CEO e cofundador da [Apolus](https://apolus.ai/?utm_source=github&utm_medium=perfil&utm_campaign=perfil-emidio)**, em Maringá (PR), e mentor na EVOA Aceleradora. Fundei e presidi a primeira Comissão de IA da OAB Paraná.
+**CEO e cofundador da [Apolus](https://apolus.ai/?utm_source=github&utm_medium=perfil&utm_campaign=perfil-emidio)** e mentor na EVOA Aceleradora. Fundei e presidi a primeira Comissão de IA da OAB Paraná.
 
 Acredito que a inteligência artificial só dá resultado quando faz o conhecimento da empresa render mais. Esse conhecimento já existe, espalhado pela empresa. Com só um pedaço dele, a IA erra, e a equipe corrige e refaz o trabalho.
 
